@@ -8,5 +8,5 @@ Estos escenarios están diseñados para validar el cumplimiento de los Requerimi
 | **EC04** | Fiabilidad | RNF004 | "Enviar 5 peticiones erróneas (IDs inexistentes, fechas invertidas)" | "JSON de error claro, sin alterar BD" | "5/5 devuelven {status,message,timestamp} ; 0 cambios en datos" |
 | **EC05** | Mantenibilidad | RNF005 | Agregar regla “máx. 2 reservas activas por día” y ejecutar endpoints existentes | Sistema sigue estable | 100% de endpoints previos responden 2xx tras el cambio |
 | **EC06** | Disponibilidad | RNF007 | "Iniciar sesión, esperar 5 min y llamar endpoint; luego 35 min y repetir" | Activa a los 5 min; expira a los 35 min | 2xx a 5 min; 401 (expirada) a 35 min |
-| **EC07** | Auditoría | RNF006 | "Realizar: reservar, cancelar, bloquear, check-in/out" | Eventos quedan registrados | 100% de operaciones críticas con traza |
+| **EC07** | Auditoría | RNF006 | "Realizar: reservar, cancelar, bloquear, check-in/out" | Eventos quedan registrados | 100% de operaciones críticas con registro {usuario, acción, fecha}|
 

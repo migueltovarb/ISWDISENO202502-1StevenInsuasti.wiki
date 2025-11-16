@@ -1,9 +1,5 @@
-# Requerimientos
-
-Esta página detalla las especificaciones funcionales y no funcionales del Sistema de Gestión de Turnos en Laboratorios.
-
+En esta página se detalla las especificaciones funcionales y no funcionales del Sistema de Gestión de Turnos en Laboratorios.
 ---
-
 ## Requerimientos Funcionales (RQF)
 
 Los RQF definen las operaciones y tareas que el sistema debe permitir realizar al usuario.

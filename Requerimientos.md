@@ -1,4 +1,4 @@
-## Requerimientos Funcionales (RQF)
+# Requerimientos Funcionales (RQF)
 
 Los RQF definen las operaciones y tareas que el sistema debe permitir realizar al usuario.
 
@@ -20,7 +20,7 @@ Los RQF definen las operaciones y tareas que el sistema debe permitir realizar a
 
 ---
 
-## Requerimientos No Funcionales (RNF)
+# Requerimientos No Funcionales (RNF)
 
 Los RNF definen los criterios de calidad, atributos y restricciones del sistema.
 

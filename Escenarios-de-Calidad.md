@@ -1,5 +1,3 @@
-Escenarios de Calidad (EC)
-
 Estos escenarios están diseñados para validar el cumplimiento de los Requerimientos No Funcionales (RNF) de nuestro sistema.
 
 | No | Atributo | RNF Relacionado | Estímulo (Prueba) | Respuesta esperada | Medida de éxito |

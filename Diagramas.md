@@ -15,7 +15,7 @@ En esta sección encontraremos los diagramas arquitectónicos y de diseño del S
 
 ## Diagrama de Clases
 
-A continuación se presentan las vistas del modelo de clases.
+A continuación tenemos las dos vistas del modelo de clases.
 
 ### Vista Lógica
 

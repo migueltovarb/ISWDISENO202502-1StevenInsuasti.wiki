@@ -11,7 +11,7 @@ A continuación, se detallan las historias de usuario para el Sistema de Gestió
 | **Nombre** | Registro de usuario |
 | **Descripción** | Como usuario (estudiante o profesor), quiero registrarme con mis datos y rol, para usar el sistema. |
 | **Criterios de Aceptación** | * Formulario: nombre, correo, contraseña, rol. <br> * Campos obligatorios; correo con formato válido; contraseña ≥ 8 caracteres. <br> * El correo no debe existir; si existe → 400 con mensaje “Correo ya registrado”. <br> * La contraseña se almacena cifrada (RNF001). <br> * Respuesta JSON de registro exitoso. |
-| ** Wireframes ** | <img width="1130" height="498" alt="image" src="https://github.com/user-attachments/assets/2b84a31c-b8d4-4347-bfda-a4dfd62ac0a6" /> |
+| **Wireframes** | <img width="1130" height="498" alt="image" src="https://github.com/user-attachments/assets/2b84a31c-b8d4-4347-bfda-a4dfd62ac0a6" /> |
 
 
 ---

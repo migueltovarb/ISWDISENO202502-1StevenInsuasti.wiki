@@ -32,7 +32,7 @@ A continuación tenemos las dos vistas del modelo de clases.
 
 ## Zip con archivos .vpp
 
-[Viistas.vpp.zip](https://github.com/user-attachments/files/23695891/Viistas.vpp.zip)
+[Vistas.vpp.zip](https://github.com/user-attachments/files/23695891/Viistas.vpp.zip)
 )
 
 

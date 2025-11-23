@@ -24,6 +24,7 @@ A continuación tenemos las dos vistas del modelo de clases.
 
 ### Vista de Desarrollo
 
+<img width="656" height="367" alt="Diagrama de clase Vista de Desarrollo" src="https://github.com/user-attachments/assets/71876bb6-540b-4462-8d97-55321eea8ee1" />
 
 ## Diagrama de Despliegue
 

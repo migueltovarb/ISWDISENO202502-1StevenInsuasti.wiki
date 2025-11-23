@@ -29,7 +29,9 @@ A continuación tenemos las dos vistas del modelo de clases.
 ## Diagrama de Despliegue
 
 <img width="592" height="402" alt="Diagrama de Despliegue" src="https://github.com/user-attachments/assets/6762e193-6cf9-4abd-9020-1d8521da0b91" />
+
 ## Zip con archivos .vpp
+
 [Viistas.vpp.zip](https://github.com/user-attachments/files/23695891/Viistas.vpp.zip)
 )
 
